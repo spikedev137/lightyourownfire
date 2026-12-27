@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Light Your Own Fire | App early access</title>
+<meta name="description" content="Pick up something you’ve been meaning to get back to. Try Glenn Edley’s journal example and request early access to Light Your Own Fire.">
+<link rel="icon" href="../favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:wght@700&amp;family=DM+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.54 "DM Sans",Arial,sans-serif}
+main,header,footer{width:min(1140px,90%);margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:22px 0;border-bottom:1px solid var(--line)}
+footer{border:0;border-top:1px solid var(--line);font-size:13px;flex-wrap:wrap}
+.title{display:flex;align-items:center;gap:11px;font-weight:bold;font-size:21px;letter-spacing:-.6px}
+.logo{width:36px;height:36px}
+main{display:grid;grid-template-columns:1.15fr 1fr;gap:6%;align-items:center;padding:50px 0}
+main>*{min-width:0}
+
+small{font-size:13px;display:block;line-height:1.48}
+.tag{font:bold 12px "DM Sans",sans-serif;color:var(--accent);letter-spacing:1.75px;text-transform:uppercase}
+h1{font-size:clamp(44px,5vw,71px);line-height:1.01;letter-spacing:-.055em;margin:17px 0 22px;text-wrap:balance}
+h1 span{color:var(--accent)}
+p{margin:12px 0}
+ul{list-style:none;padding:0;margin:20px 0 24px;font-size:16px}
+li{position:relative;padding-left:24px;margin:7px 0}
+li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:bold}
+form label{font-weight:bold;font-size:14px}
+form .row{gap:7px;margin:6px 0 10px}
+input,button,a{font:inherit;color:inherit}
+input{flex:1;min-width:0;border:1px solid var(--line);border-radius:9px;padding:15px;font-size:16px;background:#fff}
+button,.download{cursor:pointer;border:0;background:var(--accent);color:white;font-size:15px;font-weight:bold;padding:16px 18px;border-radius:9px;display:inline-block;text-decoration:none}
+button:hover,.download:hover{filter:brightness(.90)}
+:focus-visible{outline:3px solid #d99122;outline-offset:3px}
+aside{background:var(--tint);border-radius:30px;padding:clamp(22px,3vw,46px);position:relative;overflow:hidden}
+aside h2{font-size:30px;line-height:1.12;letter-spacing:-1px;margin:20px 0 12px}
+article{padding:24px;background:white;border-radius:19px;box-shadow:0 7px 22px #172e3710;margin:22px 0 16px}
+article p{font-size:16px}
+.options{display:flex;gap:8px;flex-wrap:wrap}
+.options button{border:1px solid var(--accent);background:white;color:var(--accent);padding:10px 14px;border-radius:30px}
+.options button[aria-pressed=true]{background:var(--accent);color:white}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:17px 0}
+.days b{background:var(--paper);aspect-ratio:1.2;display:grid;place-items:center;border-radius:6px;font-size:13px}
+.days b.y{background:var(--accent);color:white}
+blockquote{font:italic 23px/1.38 Georgia,serif;margin:22px 0 10px}
+#result{margin-top:15px;font-weight:bold;font-size:16px}
+.done{background:var(--tint);border-radius:13px;padding:18px}
+.photo{max-height:490px;width:auto;max-width:100%;display:block;margin:0 auto 12px;border-radius:16px}
+.opt{display:flex;align-items:flex-start;gap:9px;margin:10px 0}
+.opt input{flex:0 0 17px;height:17px;accent-color:var(--accent)}
+summary{cursor:pointer;font-size:14px;font-weight:bold}
+details{margin:14px 0}
+details p{font-size:15px}
+.download{margin-top:8px}
+
+@media(max-width:960px){form .row{display:grid;grid-template-columns:1fr}
+input{width:100%}
+main{gap:4%}
+aside{padding:20px}
+article{padding:18px}
+}
+@media(max-width:760px){main{display:block;width:min(90%,550px);padding:30px 0}
+aside{margin-top:30px}
+body{font-size:16px}
+.title{font-size:17px}
+.logo{width:28px;height:28px}
+header{padding:16px 0}
+h1{font-size:clamp(38px,10vw,52px)}
+.tag{font-size:11px}
+aside h2{font-size:26px}
+blockquote{font-size:21px}
+footer{font-size:12px}
+}
+
+
+:root{--mobile:url("../hero-bg.png");--paper:#f5f0eb;--ink:#202337;--tint:#e5e8f1;--accent:#1a2a5e;--line:#c6bfba;--signal:#f5c518;--head:"Barlow Condensed",Arial,sans-serif}
+
+
+.banner{background-color:#111a39;background-image:linear-gradient(90deg,#0d1738 0%,#0d1738 30%,#111f4740 62%,#13224a26),var(--mobile);background-position:center,right 72%;background-size:cover,70% auto;background-repeat:no-repeat;color:white}
+
+
+header{display:grid;justify-items:start;align-content:center;gap:15px;min-height:clamp(260px,23vw,350px);border:0;padding:34px 0}
+
+.title{display:block;font:normal clamp(52px,5.4vw,86px)/1.06 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.02em;text-shadow:1px 2px 3px #0004}
+
+
+.by{display:flex;align-items:center;gap:11px;text-transform:uppercase;font-size:12px;letter-spacing:.22em;font-weight:bold}
+
+.logo{width:22px;height:22px;fill:var(--signal)}
+
+.sub{font:normal 19px/1.18 "Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--signal)}
+
+
+main{padding:40px 0;align-items:start;gap:5%}
+
+.tag{display:flex;align-items:center;gap:10px;font-size:12px}
+
+.tag:before{content:"";width:26px;height:3px;background:var(--signal)}
+
+h1,aside h2{font-family:var(--head);font-weight:normal;color:var(--accent);letter-spacing:-.018em}
+
+h1{font-size:clamp(43px,4.25vw,60px);line-height:1.02;margin:12px 0 20px}
+
+
+
+aside{padding:clamp(20px,2.5vw,34px);border-radius:17px}
+
+aside h2{margin-top:14px}
+article{border-radius:12px}
+#result:empty{margin:0}
+
+blockquote{border-left:3px solid var(--signal);padding-left:16px;font-size:21px}
+
+form{border-top:1px solid var(--line);padding-top:16px}
+
+form button,.download{border-radius:6px}
+
+
+.days b.y{background:var(--signal);color:var(--accent)}
+
+.photo{max-height:445px;border-radius:12px}
+.challenge aside{text-align:center}
+
+@media(max-width:1080px){form .row{display:grid;grid-template-columns:1fr}
+form input{width:100%}
+}
+
+@media(max-width:760px){
+.banner{background-size:cover,cover;background-position:center,center 72%}
+
+.fire .banner{background-image:linear-gradient(0deg,#0d1738 0%,#0d1738ef 35%,transparent 62%),var(--mobile);background-size:cover,100% auto;background-position:center,center calc(100% - 92px)}
+
+
+header{min-height:310px;align-content:end;gap:10px;padding:22px 0}
+
+.title{font-size:clamp(36px,9.5vw,50px)}.by{font-size:10px}
+.sub{font-size:16px}
+
+main{padding:28px 0}
+h1{font-size:41px}
+
+}
+
+
+.signup{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}
+.signup a.primary{display:inline-block;background:var(--accent);color:white;text-decoration:none;border-radius:7px;font-size:16px;font-weight:700;padding:15px 21px;margin-bottom:10px}
+.signup a.primary:hover{background:#0e1941}
+.signup small{max-width:55ch;font-size:14px}
+.signup a,footer a{overflow-wrap:anywhere;text-underline-offset:3px}
+[hidden]{display:none!important}
+h1,aside h2,.sub{font-weight:700}
+.days b{min-width:0}
+.options button{min-height:44px}
+@media(max-width:480px){.title{font-size:clamp(32px,9vw,43px)}.signup a.primary{width:100%;text-align:center}aside{padding:16px}article{padding:14px}.days{gap:4px}.sub{letter-spacing:.06em}}
+</style>
+</head>
+<body class="fire"><div class="banner"><header><div class="by"><svg class="logo" aria-hidden="true" fill="var(--accent)" viewBox="0 0 36 36"><path d="M19 1Q23 10 13 17Q10 13 11 10Q-4 26 16 35Q10 26 20 20Q27 29 21 35Q41 27 19 1Z"/></svg>Glenn Edley</div>
+<div class="title">Light Your Own Fire</div>
+<div class="sub">From the book by Charles Donoghue &amp; Glenn Edley</div>
+</header></div>
+
+<main><section><div class="tag">App early access</div>
+<h1>What have you been meaning to <span>get back to?</span></h1><p>You bought the journal. You wrote a few pages. Then you missed a week. That was a couple of years ago.</p>
+<p>Where did you get to? That’s the first question I’d ask you. It’s also where we’ll start in the Light Your Own Fire app.</p>
+<ul><li>Pick one thing that still matters to you.</li>
+<li>Work out how little you could do today and still make progress.</li>
+<li>Keep count. At the end of the week, see what helped and decide what to try next.</li>
+</ul>
+
+<div class="signup" id="early-access">
+  <!-- Replace this block with the generated GreenArrow Public Form HTML for inline signup if desired. -->
+  <a id="join" class="primary" href="mailto:glenn@glennedley.com?subject=FIRE%20-%20app%20early%20access&amp;body=Please%20email%20me%20when%20Light%20Your%20Own%20Fire%20is%20ready%20to%20try.">Request early access by email</a>
+  <small id="instructions">Send the email that opens, or email FIRE to <a href="mailto:glenn@glennedley.com">glenn@glennedley.com</a>.</small>
+  <small>The app is in development. Joining is free. I’ll email you when there’s a version to try.</small>
+  <details><summary>How I’ll use your email</summary>
+    <p>I’ll use your address to handle your request and let you know when you can try the app. Your MondayMotivator subscription won’t change. To withdraw your request, email <a href="mailto:glenn@glennedley.com">glenn@glennedley.com</a>.</p>
+
+  </details>
+</div>
+
+</section><aside><div class="tag">Try an example</div>
+<h2>“I only wrote three times this fortnight.”</h2><article><b>Journal entries</b><span style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"> Entries on days 2, 6 and 11.</span><div class="days" aria-hidden="true"><b>1</b><b class="y">✓</b><b>3</b><b>4</b><b>5</b><b class="y">✓</b><b>7</b><b>8</b><b>9</b><b>10</b><b class="y">✓</b><b>12</b><b>13</b><b>14</b></div>
+<p>How many times did you write the fortnight before?</p>
+<div class="options" role="group" aria-label="Entries in the previous fortnight"><button aria-pressed="false">None</button><button aria-pressed="false">Three</button><button aria-pressed="false">Seven</button></div>
+<div id="result" aria-live="polite"></div>
+</article><blockquote>That’s what I mean by having Glenn in your pocket.</blockquote><small>Glenn Edley · Sample app prompts</small><details><summary>Why I’m building this</summary><p>I can do 100 squats every day and still put off sending someone a quote. I love the meeting. I’ve got the ideas. Then I have to put a price on them. Knowing which bit I’m avoiding gives me somewhere to start.</p>
+</details></aside></main>
+
+<footer><a href="https://www.glennedley.com/light-your-own-fire/">Light Your Own Fire · The book</a><a href="mailto:glenn@glennedley.com">Contact Glenn</a></footer>
+<script>
+const answers = [
+  "That’s three more entries. What made it easier on those days? Reckon you could do five next fortnight?",
+  "You’ve written six times in a month. Have a look at those entries. What made you pick up the pen?",
+  "What changed? If catching up feels like too much, how about one sentence about today?"
+];
+const buttons = document.querySelectorAll('.options button');
+buttons.forEach((button, index) => {
+  button.addEventListener('click', () => {
+    buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    document.querySelector('#result').textContent = answers[index];
+  });
+});
+
+// Hosted option: paste GreenArrow Public Form URLs here. Never put credentials here.
+// One default URL is enough. Optional per-send forms must target the same list.
+const forms = { direct: '', jan18: '', jan25: '' };
+const query = new URLSearchParams(location.search);
+const content = query.get('utm_content');
+const source = query.get('utm_source') === 'mondaymotivator' &&
+  query.get('utm_campaign') === 'lyof_jan27' &&
+  ['jan18','jan25'].includes(content) ? content : 'direct';
+const join = document.getElementById('join');
+if (join) {
+  const target = forms[source] || forms.direct;
+  if (/^https:\/\//i.test(target)) {
+    join.href = target;
+    join.textContent = 'Join the early-access list';
+    document.getElementById('instructions').textContent =
+      'Enter your email on the next page, then check your inbox to confirm.';
+  } else {
+    const subject = 'FIRE - Light Your Own Fire (' + source + ')';
+    join.href = 'mailto:glenn@glennedley.com?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent('Please email me when Light Your Own Fire is ready to try.');
+  }
+}
+</script>
+</body>
+</html>
